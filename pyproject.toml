@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "ovos-ollama-dialog-transformer-plugin"
 description = "Dialog transformer for OVOS, designed to return responses from Ollama"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "Mike Gray/Oscillate Labs", email = "mike@oscillatelabs.net" },
 ]
