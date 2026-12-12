@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.3](https://github.com/OscillateLabsLLC/ovos-ollama-dialog-transformer-plugin/compare/ovos-ollama-dialog-transformer-plugin-v1.1.2...ovos-ollama-dialog-transformer-plugin-v1.1.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** require Python 3.11 and bump filelock to 4.x ([2ad9469](https://github.com/OscillateLabsLLC/ovos-ollama-dialog-transformer-plugin/commit/2ad9469960df1e08cccc25ead250d5d41831a6da))
+* **deps:** require Python 3.11 and bump filelock to 4.x (CVE fixes) ([5f1d358](https://github.com/OscillateLabsLLC/ovos-ollama-dialog-transformer-plugin/commit/5f1d35824d50211b08bddb01bdc9a64da641c161))
+
 ## [1.1.2](https://github.com/OscillateLabsLLC/ovos-ollama-dialog-transformer-plugin/compare/ovos-ollama-dialog-transformer-plugin-v1.1.1...ovos-ollama-dialog-transformer-plugin-v1.1.2) (2026-11-04)
 
 
